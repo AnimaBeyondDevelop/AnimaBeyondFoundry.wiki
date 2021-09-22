@@ -1,0 +1,2 @@
+- [Español (🇪🇸)](https://github.com/AnimaBeyondDevelop/AnimaBeyondFoundry/wiki/%F0%9F%87%AA%F0%9F%87%B8)
+- [English (🇬🇧)](https://github.com/AnimaBeyondDevelop/AnimaBeyondFoundry/wiki/%F0%9F%87%AC%F0%9F%87%A7)
